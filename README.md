@@ -1,7 +1,7 @@
 # PRIVACY-AND-POLICY
 **Last updated:** 01/04/2026
 
-Thank you for using **MK CALCULATOR**.
+Thank you for using **Realtime most accuracy Weather**.
 
 This Privacy Policy explains how we handle your information when you use our application.
 
@@ -17,7 +17,7 @@ Our app:
 
 ## 2. Internet Usage
 
-MK CALCULATOR uses an internet connection for basic app functionality.
+Realtime most accuracy Weather uses an internet connection for basic app functionality.
 
 However:
 
